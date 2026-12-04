@@ -700,3 +700,12 @@ a:focus-visible, button:focus-visible{
 .chain-pulse, .chain-pulse{ background-image:none !important; -webkit-mask-image:none !important; mask-image:none !important; }
 .chain-pulse svg{ display:block; width:100%; height:100%; overflow:visible; }
 .chain-pulse path{ fill:none; stroke:var(--orange); stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+
+/* ---------- mobile : l'onde laisse la place à un simple point orange qui descend la ligne ---------- */
+@media (max-width:800px){
+  .chain-pulse{
+    width:9px; height:9px; border-radius:50%; background-color:var(--orange);
+    box-shadow:0 0 12px 2px rgba(247,160,4,0.55); filter:none;
+  }
+  .chain-pulse svg{ display:none; }
+}
