@@ -116,7 +116,7 @@ if ('IntersectionObserver' in window) {
   const dots = Array.from(root.querySelectorAll('.news-dot'));
   const frame = root.querySelector('iframe[data-src]');
   const cardSlide = frame ? slides.indexOf(frame.closest('.news-slide')) : -1;
-  const DELAY = 7000, CARD_MAX = 23000;
+  const DELAY = 5000, CARD_MAX = 7000;
   const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   let i = 0, timer = null, paused = false, busy = false, visible = false, started = false, cardDone = false;
 
